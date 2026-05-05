@@ -1,0 +1,35 @@
+<odoo>
+    <data>
+
+        <record id="view_kelas_list" model="ir.ui.view">
+            <field name="name">dev.sekolah.kelas.list</field>
+            <field name="model">dev.sekolah.kelas</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="name"/>
+                    <field name="sekolah_id"/>
+                    <field name="kapasitas"/>
+                    <field name="guru_id"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_kelas_form" model="ir.ui.view">
+            <field name="name">dev.sekolah.kelas.form</field>
+            <field name="model">dev.sekolah.kelas</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name"/>
+                            <field name="sekolah_id"/>
+                            <field name="kapasitas"/>
+                            <field name="guru_id"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+    </data>
+</odoo>
